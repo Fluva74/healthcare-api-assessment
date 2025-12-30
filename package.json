@@ -1,0 +1,12 @@
+{
+  "name": "healthcare-api-assessment",
+  "version": "1.0.0",
+  "description": "Healthcare API Assessment for data processing and risk scoring",
+  "main": "healthcare_assessment.js",
+  "scripts": {
+    "start": "node healthcare_assessment.js"
+  },
+  "dependencies": {
+    "axios": "^1.6.0"
+  }
+}
